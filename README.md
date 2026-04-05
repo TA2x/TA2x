@@ -1,7 +1,7 @@
 # Taha H. Alkhawtani
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00FFAA&center=true&vCenter=true&width=500&lines=Low-Level+Software+Engineer;Systems+Programmer;Building+Efficient+and+Performant+Systems" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00FFAA&center=true&vCenter=true&width=500&lines=Low-Level+Software+Engineer;Systems+Programmer;Building+Efficient+Systems" />
 </p>
 
 ---
