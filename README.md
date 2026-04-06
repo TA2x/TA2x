@@ -57,7 +57,7 @@ With a strong interest in systems programming, I work on creating optimized and 
 ---
 
 ## Contact
-- Email: taha.alkhawtani@proton.me  
+- Email: taha@taha-k.dev  
 - Location: Medina, Saudi Arabia  
 - Portfolio: https://taha-k.dev/
 
